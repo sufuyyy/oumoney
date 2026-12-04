@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2A1B5C"/>
+  <circle cx="214" cy="268" r="124" fill="#CAADFF"/>
+  <circle cx="318" cy="236" r="112" fill="#FFADC7"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="132" fill="#18181B">Rp</text>
+</svg>

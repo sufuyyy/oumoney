@@ -1,0 +1,119 @@
+@import 'tailwindcss';
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/plus-jakarta-sans/800.css';
+
+/* Tokens from the Oumoney design canvas */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #18181b;
+  --color-primary: #2a1b5c;
+  --color-secondary: #caadff;
+  --color-muted: #f6f3ff;
+  --color-muted-fg: #615c70;
+  --color-accent: #f1ebff;
+  --color-line: #ece7f7;
+  --color-input: #ddd5f0;
+  --color-ring: #af99ff;
+  --color-masuk: #caadff;
+  --color-masuk-strong: #af99ff;
+  --color-masuk-soft: #f4efff;
+  --color-keluar: #ffadc7;
+  --color-keluar-strong: #ff99b6;
+  --color-keluar-soft: #ffc2e2;
+  --color-keluar-track: #ffe6ef;
+  --color-ontint: #4a4458;
+  --color-danger: #b42318;
+  --color-danger-ink: #8a1c12;
+  --color-danger-soft: #fef0ee;
+  --color-danger-line: #f6cfc9;
+}
+
+@layer base {
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* Number fields should not show browser spinners */
+input[inputmode='numeric']::-webkit-outer-spin-button,
+input[inputmode='numeric']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+}
+
+@keyframes pulse-soft {
+  50% {
+    opacity: 0.55;
+  }
+}
+.skeleton {
+  background: var(--color-accent);
+  animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.sheet-panel {
+  animation: sheet-up 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.sheet-scrim {
+  animation: fade-in 0.2s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton,
+  .spin,
+  .sheet-panel,
+  .sheet-scrim {
+    animation: none;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}

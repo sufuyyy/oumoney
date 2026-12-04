@@ -1,0 +1,21 @@
+import type { MetadataRoute } from 'next'
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: 'Oumoney',
+    short_name: 'Oumoney',
+    description: 'Catatan keuangan keluarga',
+    start_url: '/',
+    scope: '/',
+    display: 'standalone',
+    orientation: 'portrait',
+    background_color: '#FFFFFF',
+    theme_color: '#FFFFFF',
+    lang: 'id',
+    icons: [
+      { src: '/app-icon-192.png', sizes: '192x192', type: 'image/png' },
+      { src: '/app-icon-512.png', sizes: '512x512', type: 'image/png' },
+      { src: '/app-icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+    ],
+  }
+}
