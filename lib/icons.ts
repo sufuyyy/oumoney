@@ -7,8 +7,10 @@ export interface IkonOption {
 export const IKON_KATEGORI: IkonOption[] = [
   { key: 'rumah', label: 'Rumah tangga' },
   { key: 'makan', label: 'Makan' },
+  { key: 'jajan', label: 'Jajan' },
   { key: 'transport', label: 'Transport' },
   { key: 'tagihan', label: 'Tagihan' },
+  { key: 'tarik-tunai', label: 'Tarik tunai' },
   { key: 'belanja', label: 'Belanja' },
   { key: 'listrik', label: 'Listrik' },
   { key: 'internet', label: 'Internet dan pulsa' },
